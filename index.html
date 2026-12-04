@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Central de Volume</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Central de Volume</h1>
+  </header>
+
+  <main id="app">
+
+    <section id="history">
+      <h2>Histórico</h2>
+      <p>Ações: <span id="actionsCount">0</span></p>
+      <ol id="historyList"></ol>
+    </section>
+
+    
+    <section id="audio-panel">
+      <h2>Áudio</h2>
+      <audio id="player" src="assets/audio/Music.mp3" loop></audio>
+      <div class="linha">
+        <button id="startAudio" type="button">Iniciar audio</button>
+        <button id="stopAudio" type="button">Parar áudio</button>
+        
+        <button id="resetBtn" type="button">Reiniciar</button>
+      </div>
+    </section>
+
+    
+    <section id="volume-status">
+      <h2>Situação</h2>
+      <p>Volume: <span id="currentVolume">20</span>%</p>
+      <div class="barra"><div id="volumeBar"></div></div>
+      <p>Mudo: <strong id="muteStatus">não</strong></p>
+      <p id="currentStep">-</p>
+    </section>
+
+    <section id="mechanics">
+      <h2>Árvore e Fornalha</h2>
+
+      <article id="m1-mouse">
+        <h3>use seu mouse</h3>
+        <div id="cena" class="cena">
+          <div id="arvore" class="arvore">
+            <img src="assets/images/Arvore.png" alt="Árvore" draggable="false">
+          </div>
+          <div class="centro">
+            <div id="zonaLenha" class="zona-lenha"></div>
+            <div id="bancada" class="bancada">
+              <span class="bancada-titulo">Bancada</span>
+              <div class="slots">
+                <div class="slot-bancada"></div>
+                <div class="slot-bancada"></div>
+              </div>
+            </div>
+          </div>
+          <div id="fornalha" class="fornalha">
+            <img src="assets/images/Fornalha.gif" alt="Fornalha" draggable="false">
+          </div>
+        </div>
+        <p>Itens na tela: <span id="lenhaCount">0</span></p>
+      </article>
+
+      <article id="m2-teclado">
+        <h3>Comandos: "unir" </h3>
+        <p>Digitado: <code id="bufferTeclas">-</code></p>
+        <p>Última combinação: <strong id="ultimaUniao">-</strong></p>
+      </article>
+
+      <p id="mensagem" role="status"></p>
+    </section>
+
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
