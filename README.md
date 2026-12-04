@@ -15,7 +15,6 @@ Abra a pasta no VS Code e rode `index.html` com a extensão Live Server os scrip
 Não foram usadas bibliotecas nem frameworks externos: apenas HTML, CSS e JavaScript puro.
 
 ## Roteiro de demonstração
-(descrever)
+
 
 ## Testes realizados
-(evidências)
